@@ -1,10 +1,22 @@
 # Talks, newest first. Fields: date, title, event, location (optional), url (optional), note (optional).
 
+- date: 2026-11-14
+  title: "Poster with Yurun Sun and Pietro Panzarasa"
+  event: "3rd Workshop on LLMs and Generative AI for Finance, ACM International Conference on AI in Finance (ICAIF 2026), Bocconi University"
+  location: "Milan, Italy"
+  note: "Poster, presented by Yurun Sun"
+
+- date: 2026-06-26
+  title: "AI Tools in Business Research: Evolving Computational Workflows and the Challenge of Transparency and Reproducibility"
+  event: "AOM-sponsored colloquium Advancing Management Research with Computational Methods, University of Sussex"
+  location: "Brighton, UK"
+  note: "Invited talk"
+
 - date: 2025-12-03
   title: "Data Governance and Access to Social Media Data"
-  event: "Promoting Research in Social Media and Health (PRISM Health) Symposium, University of California San Francisco"
+  event: "Data Access session, Promoting Research in Social Media and Health (PRISM) Symposium 2025, University of California San Francisco"
   location: "San Francisco, USA"
-  note: "Invited talk"
+  note: "Invited speaker"
 
 - date: 2025-11-19
   title: "Building a Responsible Data Science Workflow for Business Research"
