@@ -5,7 +5,7 @@ aliases:
   - /courses/reproducible/reproducible-data-science/
 ---
 
-I teach machine learning, business analytics and social network analysis, with an emphasis on open, reproducible research and responsible analysis of real-world data.
+I teach machine learning and AI for business, business analytics and social network analysis, with an emphasis on open, reproducible research and responsible analysis of real-world data.
 
 ## Modules at Queen Mary University of London
 

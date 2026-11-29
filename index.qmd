@@ -51,7 +51,7 @@ My research is on the **evaluation and human oversight of AI**. I study how peop
 
 My background is interdisciplinary. I hold a DPhil in Development Studies from the University of Oxford. I was previously a Lecturer in Computational Social Science at the University of Essex and held postdoctoral positions at Stanford University and the University of Chicago.
 
-I teach machine learning, business analytics and social network analysis, with an emphasis on open, reproducible research and responsible analysis of real-world data. I am a Fellow of the Higher Education Academy, serve on the Steering Committee of the [PRISM Health Symposium](https://prism.ucsf.edu/) (UCSF), and am a member of the UK multimodal AI community. I supervise PhD and Master's students and welcome PhD applicants interested in the evaluation and oversight of AI, responsible data science and computational social science.
+I teach machine learning and AI for business, business analytics and social network analysis, with an emphasis on open, reproducible research and responsible analysis of real-world data. I am a Fellow of the Higher Education Academy, serve on the Steering Committee of the [PRISM Health Symposium](https://prism.ucsf.edu/) (UCSF), and am a member of the UK multimodal AI community. I supervise PhD and Master's students and welcome PhD applicants interested in the evaluation and oversight of AI, responsible data science and computational social science.
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-6}
