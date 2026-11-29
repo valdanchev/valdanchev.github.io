@@ -1,7 +1,7 @@
 # Talks, newest first. Fields: date, title, event, location (optional), url (optional), note (optional).
 
 - date: 2026-11-14
-  title: "Poster with Yurun Sun and Pietro Panzarasa"
+  title: "A Holistic Evaluation of Large Language Models for Earnings Forecasting (with Yurun Sun and Pietro Panzarasa)"
   event: "3rd Workshop on LLMs and Generative AI for Finance, ACM International Conference on AI in Finance (ICAIF 2026), Bocconi University"
   location: "Milan, Italy"
   note: "Poster, presented by Yurun Sun"
