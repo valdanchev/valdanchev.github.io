@@ -33,6 +33,9 @@ website:
       - icon: github
         href: https://github.com/valdanchev
         aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/valdanchev
+        aria-label: LinkedIn
       - icon: twitter-x
         href: https://twitter.com/valdanchev
         aria-label: X (Twitter)

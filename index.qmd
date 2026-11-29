@@ -25,6 +25,9 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/valdanchev
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/valdanchev
     - icon: archive
       text: OSF
       href: https://osf.io/e96t4/
