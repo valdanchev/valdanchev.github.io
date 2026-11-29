@@ -42,7 +42,7 @@ listing:
   filter-ui: false
 ---
 
-I am a Senior Lecturer (Associate Professor) in Business Analytics at the [School of Business and Management, Queen Mary University of London](https://www.qmul.ac.uk/business-school/), an Academic Fellow of the QMUL [Digital Environment Research Institute (DERI)](https://www.qmul.ac.uk/deri/), and a [Fellow of the Software Sustainability Institute](https://www.software.ac.uk/fellowship-programme/valentin-danchev).
+I am a Senior Lecturer (Associate Professor) in Business Analytics at the [School of Business and Management, Queen Mary University of London](https://www.qmul.ac.uk/business-school/), an Academic Fellow of the QMUL [Digital Environment Research Institute (DERI)](https://www.qmul.ac.uk/deri/), and a [Fellow of the Institute for Research Software](https://www.software.ac.uk/programmes/fellowship-programme).
 
 My research is on the **evaluation and human oversight of AI**. I study how people rely on advice from AI systems and large language models, how to evaluate the robustness and reliability of AI and machine learning in the social and health sciences, and how data governance can support responsible AI. This work builds on my longer-standing research in reproducibility, transparency and metascience, and in network science applied to scientific communities, health misinformation and global migration.
 
