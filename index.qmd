@@ -55,6 +55,7 @@ I teach machine learning, business analytics and social network analysis, with a
 #### Interests
 ::: {.interests}
 - Evaluation of AI and LLMs
+- Business analytics
 - Human oversight and reliance on AI
 - Responsible data science
 - Data governance

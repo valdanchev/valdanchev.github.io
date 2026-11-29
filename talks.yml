@@ -41,7 +41,7 @@
   event: "Workshop on Responsible Data Science and AI Research: Fairness, Safety, Reproducibility, Digital Environment Research Institute (DERI), Queen Mary University of London"
   location: "London, UK"
   url: "https://www.responsible-ai.science"
-  note: "Main organiser"
+  note: "Co-organiser"
 
 - date: 2024-02-28
   title: "Building a Responsible Data Science and Machine Learning Workflow"
@@ -127,8 +127,7 @@
   event: "Economic Sociology Working Group, MIT Sloan School of Management"
   location: "Cambridge, USA"
 
-- date: 2018-01-01
-  label: "2018"
+- date: 2018-01-30
   title: "Centralized Scientific Communities More Likely Generate Non-Replicable Results"
   event: "Organizations & Markets Workshop, Chicago Booth, University of Chicago"
   location: "Chicago, USA"
