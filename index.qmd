@@ -1,0 +1,83 @@
+---
+title: "Valentin Danchev"
+subtitle: "Senior Lecturer (Associate Professor) in Business Analytics<br>Queen Mary Business School, Queen Mary University of London"
+pagetitle: "Valentin Danchev"
+image: images/avatar.jpeg
+image-alt: "Photo of Valentin Danchev"
+aliases:
+  - /author/valentin-danchev/
+  - /authors/
+  - /author/
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:v.danchev@qmul.ac.uk
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=ehUU2aQAAAAJ&hl=en
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-7563-0168
+    - icon: github
+      text: GitHub
+      href: https://github.com/valdanchev
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/valdanchev
+    - icon: archive
+      text: OSF
+      href: https://osf.io/e96t4/
+    - icon: building
+      text: QMUL profile
+      href: https://www.qmul.ac.uk/business-school/staff/academic/profiles/danchev.html
+listing:
+  id: recent-news
+  contents: news.yml
+  template: _templates/news.ejs
+  sort: "date desc"
+  max-items: 5
+  date-format: "D MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+---
+
+I am a Senior Lecturer (Associate Professor) in Business Analytics at the [Queen Mary Business School](https://www.qmul.ac.uk/business-school/), Queen Mary University of London, an Academic Fellow of the QMUL [Digital Environment Research Institute (DERI)](https://www.qmul.ac.uk/deri/), and a [Fellow of the Institute for Research Software](https://www.software.ac.uk/programmes/fellowship-programme).
+
+My research is on the **evaluation and human oversight of AI**. I study how people rely on advice from AI systems and large language models, how to evaluate the robustness and reliability of AI and machine learning across business organisations and the public sector, and how data governance can support responsible AI. This work builds on my longer-standing research in reproducibility, transparency and metascience, and in network science applied to scientific communities, health misinformation and global migration.
+
+My background is interdisciplinary. I hold a DPhil in Development Studies from the University of Oxford. I was previously a Lecturer in Computational Social Science at the University of Essex and held postdoctoral positions at Stanford University and the University of Chicago.
+
+I teach machine learning, business analytics and social network analysis, with an emphasis on open, reproducible research and responsible analysis of real-world data. I am a Fellow of the Higher Education Academy, serve on the Steering Committee of the [PRISM Health Symposium](https://prism.ucsf.edu/) (UCSF), and am a member of the UK multimodal AI community. I supervise PhD and Master's students and welcome PhD applicants interested in the evaluation and oversight of AI, responsible data science and computational social science.
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+#### Interests
+::: {.interests}
+- Evaluation of AI and LLMs
+- Business analytics
+- Human oversight and reliance on AI
+- Responsible data science
+- Data governance
+- Reproducibility and metascience
+- Network science
+- Digital health
+- Human mobility and migration
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+#### Education
+- DPhil in Development Studies, University of Oxford, 2015
+- MA in Sociological Research, University of Essex, 2010
+:::
+:::
+
+## Recent news {style="margin-top: 2.5rem"}
+
+::: {#recent-news}
+:::
+
+[All news →](news.qmd)

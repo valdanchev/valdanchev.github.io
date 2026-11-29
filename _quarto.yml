@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - images/
+
+website:
+  title: "Valentin Danchev"
+  site-url: "https://valdanchev.github.io"
+  description: "Senior Lecturer (Associate Professor) in Business Analytics, Queen Mary University of London"
+  favicon: images/favicon.png
+  open-graph: true
+  twitter-card:
+    site: "@valdanchev"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: talks.qmd
+        text: Talks
+      - href: teaching.qmd
+        text: Teaching
+      - href: news.qmd
+        text: News
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: envelope
+        href: mailto:v.danchev@qmul.ac.uk
+        aria-label: Email
+      - icon: github
+        href: https://github.com/valdanchev
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/valdanchev
+        aria-label: LinkedIn
+      - icon: twitter-x
+        href: https://twitter.com/valdanchev
+        aria-label: X (Twitter)
+  page-footer:
+    left: "© 2026 Valentin Danchev"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [cosmo, styles.scss, styles-dark.scss]
+    toc: false
+    page-layout: article
+    smooth-scroll: true
+    link-external-newwindow: false

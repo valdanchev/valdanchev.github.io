@@ -1,0 +1,14 @@
+---
+title: "Talks"
+aliases:
+  - /talk/
+  - /talk/prism/
+  - /talk/data-sharing-rct/
+listing:
+  contents: talks.yml
+  template: _templates/talks.ejs
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+---

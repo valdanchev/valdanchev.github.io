@@ -1,0 +1,8 @@
+<ul class="news-list list-unstyled">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>>
+<span class="news-date"><%= item.label ? item.label : item.date %></span>
+<span class="news-text"><%= item.text %></span>
+</li>
+<% } %>
+</ul>

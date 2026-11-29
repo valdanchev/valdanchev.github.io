@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+$primary: #1f5f8b;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-size-root: 17px;
+$navbar-bg: #ffffff;
+$navbar-fg: #333333;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+.news-list li, .talk-list li { display: flex; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid rgba(127,127,127,.15); }
+.news-date { flex: 0 0 6.5rem; color: $text-muted; font-variant-numeric: tabular-nums; font-size: .92em; padding-top: .1em; }
+.talk-event { color: $text-muted; font-size: .92em; }
+
+.pub { margin: 0 0 1.1rem 0; } .pub p:empty { display: none; }
+.pub-year { margin-top: 2rem; border-bottom: 1px solid rgba(127,127,127,.25); padding-bottom: .3rem; }
+.pub-title { font-weight: 600; }
+.pub-authors { font-size: .95em; }
+.pub-venue { font-size: .95em; color: $text-muted; }
+.pub-type { font-size: .75em; text-transform: uppercase; letter-spacing: .04em; margin-left: .4rem; opacity: .8; }
+.pub-links { margin-top: .35rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.pub-links .btn { padding: .05rem .55rem; font-size: .8rem; margin: 0 .35rem .35rem 0; border-radius: .25rem; }
+.pub-abstract summary { font-size: .85rem; color: $primary; cursor: pointer; margin-top: .3rem; }
+.pub-abstract p { font-size: .9em; margin-top: .4rem; }
+
+.interests ul { margin-bottom: 0; }
+@media (max-width: 576px) { .news-date { flex-basis: 5.2rem; } }
+.talk-note { font-size: .72em; text-transform: uppercase; letter-spacing: .04em; color: $text-muted; margin-left: .35rem; white-space: nowrap; }

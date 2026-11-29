@@ -1,0 +1,27 @@
+---
+title: "Teaching"
+aliases:
+  - /courses/
+  - /courses/reproducible/reproducible-data-science/
+---
+
+I teach machine learning, business analytics and social network analysis, with an emphasis on open, reproducible research and responsible analysis of real-world data.
+
+## Modules at Queen Mary University of London
+
+- **BUS265 Machine Learning and Digital Technology** (undergraduate)
+- **BUS346 Social Network Analysis** (undergraduate)
+
+I also supervise PhD and Master's dissertation students.
+
+## Open teaching materials
+
+### Reproducible Data Science with Python
+
+[![](https://img.shields.io/badge/JOSE-10.21105%2Fjose.00156-blue)](https://doi.org/10.21105/jose.00156)
+
+An [open textbook](https://valdanchev.github.io/reproducible-data-science-python/intro.html) that uses real-world social data sets related to the COVID-19 pandemic to introduce open, reproducible and ethical data analysis with hands-on Python and Jupyter. Topics include reproducible research workflows, data wrangling, exploratory data analysis, data visualisation, clustering, prediction and machine learning, causal inference, and network analysis. It is available open access under a CC BY-SA 4.0 licence, with source code on [GitHub](https://github.com/valdanchev/reproducible-data-science-python), and is described in the *Journal of Open Source Education* ([Danchev, 2022](https://doi.org/10.21105/jose.00156)).
+
+### Dynamic Documents with Jupyter Notebook for Reproducible Workflows
+
+A hands-on tutorial I gave as invited faculty at the Berkeley Initiative for Transparency in the Social Sciences (BITSS) Research Transparency and Reproducibility Training, 2021. Materials are on [GitHub](https://github.com/valdanchev/dynamic-documents-with-jupyter-notebook) and [OSF](https://osf.io/tdhck/).

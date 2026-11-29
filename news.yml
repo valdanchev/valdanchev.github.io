@@ -1,0 +1,128 @@
+# News items, newest first. Each item: date (YYYY-MM-DD) and text (Markdown links allowed as HTML).
+# The homepage shows the five most recent items; the News page shows all of them.
+
+- date: 2025-08-27
+  text: >-
+    I have been promoted to Senior Lecturer (Associate Professor) in Business Analytics at the
+    School of Business and Management, Queen Mary University of London.
+
+- date: 2026-11-14
+  text: >-
+    Our joint work with PhD student Yurun Sun and Pietro Panzarasa, <em>A Holistic Evaluation of Large Language Models
+    for Earnings Forecasting</em>, is presented as a poster by Yurun at the 3rd Workshop on LLMs and Generative AI for
+    Finance, ACM ICAIF 2026, Bocconi University, Milan.
+
+- date: 2026-06-26
+  text: >-
+    I gave an invited talk, <em>AI Tools in Business Research: Evolving Computational Workflows and the Challenge of
+    Transparency and Reproducibility</em>, at the Academy of Management-sponsored colloquium <em>Advancing Management
+    Research with Computational Methods</em>, University of Sussex, Brighton.
+
+- date: 2025-12-03
+  text: >-
+    I was an invited speaker in the Data Access session of the Promoting Research in Social Media and Health (PRISM)
+    Symposium 2025, University of California San Francisco, speaking on <em>Data Governance and Access to Social Media Data</em>.
+
+- date: 2025-11-19
+  text: >-
+    I gave an invited talk, <em>Building a Responsible Data Science Workflow for Business Research</em>, at the
+    'Food for Thought' Seminar, Norwich Business School, University of East Anglia.
+
+- date: 2025-11-06
+  text: >-
+    I gave an invited talk, <em>Can Exposure to Multiple Reasoning Models Mitigate Human Overreliance on Large
+    Language Models (LLMs)? A Survey Experiment</em>, at the Digital Environment Research Institute (DERI) Seminar,
+    Queen Mary University of London. I also presented this work at the Centre for Complexity Science, Imperial
+    College London, on 23 October 2025.
+
+- date: 2025-10-21
+  text: >-
+    Our perspective <em>Towards deployment-centric multimodal AI beyond vision and language</em>,
+    written with the UK multimodal AI community, is now published in
+    <a href="https://arxiv.org/abs/2504.03603"><em>Nature Machine Intelligence</em></a>.
+
+- date: 2024-07-18
+  text: >-
+    Our paper <a href="https://doi.org/10.1371/journal.pcbi.1012232"><em>Ten simple rules for building and
+    maintaining a responsible data science workflow</em></a> (with Sara Stoudt, Yacine Jernite, Brandeis Marshall,
+    Ben Marwick, Malvika Sharan and Kirstie Whitaker) is published in <em>PLOS Computational Biology</em>.
+
+- date: 2024-03-21
+  text: >-
+    I co-organised the <a href="https://www.responsible-ai.science">Workshop on Responsible Data Science and AI
+    Research (Fairness | Safety | Reproducibility)</a> with Adrian Weller, Malvika Sharan and Amaya Gallagher-Syed,
+    hosted by the Digital Environment Research Institute (DERI), Queen Mary University of London.
+
+- date: 2022-10-24
+  text: >-
+    My open learning resource <a href="https://doi.org/10.21105/jose.00156"><em>Reproducible Data Science with
+    Python</em></a> is published in the <em>Journal of Open Source Education</em>.
+
+- date: 2022-09-12
+  text: >-
+    I have joined the School of Business and Management at Queen Mary University of London as a Lecturer
+    (Assistant Professor) in Business Analytics.
+
+- date: 2022-06-21
+  text: >-
+    Our paper <a href="https://doi.org/10.1145/3531146.3534637"><em>Data governance in the age of large-scale
+    data-driven language technology</em></a>, from the BigScience data governance working group, is presented at
+    ACM FAccT 2022 in Seoul.
+
+- date: 2022-01-13
+  text: >-
+    I have been awarded a <a href="https://www.software.ac.uk/programmes/fellowship-programme">Software
+    Sustainability Institute Fellowship</a> for 2022 (the Institute is now the Institute for Research Software).
+
+- date: 2021-12-07
+  text: >-
+    Our abstract <em>Evaluating the Prevalence of Health-Related Misinformation across Multiple Social-Media
+    Platforms</em> (with Hamid Nejadghorban, Victoria Stensland and Joshua Hodgkin) was accepted for oral
+    presentation at the BSA Virtual Annual Conference 2022, 20–22 April 2022.
+
+- date: 2021-12-07
+  text: >-
+    Our chapter with Mason A. Porter, <em>Migration networks: applications of network analysis to macroscale
+    migration patterns</em>, is published in McAuliffe, M. (Ed.)
+    <a href="https://www.e-elgar.com/shop/gbp/research-handbook-on-international-migration-and-digital-technology-9781839100604.html">Research
+    Handbook on International Migration and Digital Technology</a>, Edward Elgar, 2021. A preprint is available at
+    <a href="https://arxiv.org/abs/2002.10992">arXiv:2002.10992</a>; data and code are on <a href="https://osf.io/dgr6x/">OSF</a>.
+
+- date: 2021-12-03
+  text: >-
+    I gave a lightning talk, <em>Networked Marketplaces for Responsible Sharing of Research Data</em>, at the
+    Association for Interdisciplinary Metaresearch and Open Science conference (AIMOS 2021).
+
+- date: 2021-11-11
+  text: >-
+    I was invited to speak at the 2022 Toronto Workshop on Reproducibility, hosted by CANSSI Ontario and the Data
+    Sciences Institute at the University of Toronto, 23–25 February 2022.
+
+- date: 2021-10-28
+  text: >-
+    I organised and took part in the panel
+    <a href="https://pydata.org/global2021/schedule/presentation/130/transparent-responsible-and-trustworthy-data-science-workflows/">Building
+    Responsible Data Science Workflows: Transparency, Reproducibility, and Ethics by Design</a> at PyData Global 2021.
+
+- date: 2021-10-25
+  text: >-
+    I am a co-author on Naudet <em>et al.</em>,
+    <a href="https://doi.org/10.1371/journal.pmed.1003844">Medical journal requirements for clinical trial data
+    sharing: Ripe for improvement</a>, published in <em>PLOS Medicine</em>.
+
+- date: 2021-09-03
+  text: >-
+    I was invited faculty at the Research Transparency and Reproducibility Training (RT2) of the Berkeley Initiative
+    for Transparency in the Social Sciences. With Hamid Nejadghorban, we gave a hands-on tutorial on
+    <a href="https://github.com/valdanchev/dynamic-documents-with-jupyter-notebook">Dynamic Documents with Jupyter
+    Notebook for Reproducible Workflows</a> (materials on <a href="https://osf.io/tdhck/">OSF</a>).
+
+- date: 2021-06-16
+  text: >-
+    I spoke about my open learning resource Reproducible Data Science at the 2021 National Workshop on Data Science
+    Education, organised by UC Berkeley's Division of Computing, Data Science, and Society.
+
+- date: 2021-06-09
+  text: >-
+    My learning resource <a href="https://valdanchev.github.io/reproducible-data-science-python/intro.html">Reproducible
+    Data Science with Open-Source Python Tools and Real-World Data</a> is available open access under a CC BY-SA 4.0 licence.

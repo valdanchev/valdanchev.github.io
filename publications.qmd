@@ -1,0 +1,21 @@
+---
+title: "Publications"
+aliases:
+  - /publication/
+  - /publication/centralized-communities/
+  - /publication/clinical-trial-data-sharing/
+  - /publication/meta-research/
+  - /publication/migration-connectivity/
+  - /publication/migration-networks/
+  - /publication-type/2/
+  - /publication-type/3/
+  - /publication_types/
+listing:
+  contents: publications.yml
+  template: _templates/pubs.ejs
+  sort: "date desc"
+  sort-ui: false
+  filter-ui: false
+---
+
+For a complete and up-to-date list, see my [Google Scholar profile](https://scholar.google.com/citations?user=ehUU2aQAAAAJ&hl=en). Open data and code for my papers are on [OSF](https://osf.io/e96t4/) and [GitHub](https://github.com/valdanchev).

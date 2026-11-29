@@ -1,0 +1,149 @@
+- id: multimodal-ai
+  year: 2025
+  date: '2025-10-21'
+  type: Journal article
+  title: Towards deployment-centric multimodal AI beyond vision and language
+  authors: Liu X, Zhang J, Zhou S, et al. (incl. <strong>Danchev V</strong>), Lu H
+  venue: <em>Nature Machine Intelligence</em>, 7(10), 1612–1624
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2504.03603
+  - label: Data
+    url: https://github.com/multimodalAI/multimodal-ai-landscape
+- id: ten-simple-rules
+  year: 2024
+  date: '2024-07-18'
+  type: Journal article
+  title: Ten simple rules for building and maintaining a responsible data science workflow
+  authors: Stoudt S, Jernite Y, Marshall B, Marwick B, Sharan M, Whitaker K, <strong>Danchev V</strong>
+  venue: <em>PLOS Computational Biology</em>, 20(7), e1012232
+  links:
+  - label: DOI
+    url: https://doi.org/10.1371/journal.pcbi.1012232
+- id: bloom
+  year: 2022
+  date: '2022-11-09'
+  type: Preprint
+  title: 'BLOOM: A 176B-parameter open-access multilingual language model'
+  authors: Le Scao T, et al. (BigScience Workshop, incl. <strong>Danchev V</strong>)
+  venue: <em>arXiv</em>:2211.05100
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2211.05100
+- id: jose
+  year: 2022
+  date: '2022-10-24'
+  type: Journal article
+  title: 'Reproducible Data Science with Python: An open learning resource'
+  authors: <strong>Danchev V</strong>
+  venue: <em>Journal of Open Source Education</em>, 5(56), 156
+  links:
+  - label: DOI
+    url: https://doi.org/10.21105/jose.00156
+  - label: Textbook
+    url: https://valdanchev.github.io/reproducible-data-science-python/intro.html
+  - label: Code
+    url: https://github.com/valdanchev/reproducible-data-science-python
+- id: data-governance
+  year: 2022
+  date: '2022-06-21'
+  type: Conference paper
+  title: Data governance in the age of large-scale data-driven language technology
+  authors: Jernite Y, Nguyen H, Biderman S, Rogers A, Masoud M, <strong>Danchev V</strong>, et al.
+  venue: <em>Proceedings of the 2022 ACM Conference on Fairness, Accountability, and Transparency (FAccT ’22)</em>, 2206–2222
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3531146.3534637
+  - label: arXiv
+    url: https://arxiv.org/abs/2206.03216
+- id: plos-med
+  year: 2021
+  date: '2021-10-25'
+  type: Journal article
+  title: 'Medical journal requirements for clinical trial data sharing: Ripe for improvement'
+  authors: Naudet F, Siebert M, Pellen C, Gaba J, Axfors C, Cristea I, <strong>Danchev V</strong>, Mansmann U, Ohmann C, Wallach JD, Moher D, Ioannidis JPA
+  venue: <em>PLOS Medicine</em>, 18(10), e1003844
+  links:
+  - label: DOI
+    url: https://doi.org/10.1371/journal.pmed.1003844
+- id: migration-networks
+  year: 2021
+  date: '2021-12-07'
+  type: Book chapter
+  title: 'Migration networks: Applications of network analysis to macroscale migration patterns'
+  authors: <strong>Danchev V</strong>, Porter MA
+  venue: In M. McAuliffe (Ed.), <em>Research Handbook on International Migration and Digital Technology</em>. Edward Elgar
+  links:
+  - label: Publisher
+    url: https://www.e-elgar.com/shop/gbp/research-handbook-on-international-migration-and-digital-technology-9781839100604.html
+  - label: arXiv
+    url: https://arxiv.org/abs/2002.10992
+  - label: Data & code
+    url: https://osf.io/dgr6x/
+  abstract: An emerging area of research is the study of macroscale migration patterns as a network of nodes that represent places (e.g., countries, cities, and rural areas) and edges that encode migration ties that connect those places. In this chapter, we first review advances in the study of migration networks and recent work that has employed network analysis to examine such networks at different geographical scales. In our discussion, we focus in particular on global-scale migration networks. We then propose ways to leverage network analysis in concert with digital technologies and online geolocated data to examine the structure and dynamics of migration networks. The implementation of such approaches for studying migration networks faces many challenges, including ethical ones, methodological ones, socio-technological ones (e.g., data availability and reuse), and research reproducibility. We detail these challenges, and we then consider possible ways of linking digital geolocated data to administrative and survey data as a way of harnessing new technologies to construct increasingly realistic migration networks (e.g., using multiplex networks). We also briefly discuss new methods (e.g., multilayer network analysis) in network analysis and adjacent fields (e.g., machine learning) that can help advance understanding of macroscale patterns of migration.
+- id: clinical-trial-data-sharing
+  year: 2021
+  date: '2021-01-28'
+  type: Journal article
+  title: Evaluation of data sharing after implementation of the International Committee of Medical Journal Editors data sharing statement requirement
+  authors: <strong>Danchev V</strong>, Min Y, Borghi J, Baiocchi M, Ioannidis JPA
+  venue: <em>JAMA Network Open</em>, 4(1), e2033972
+  links:
+  - label: DOI
+    url: https://doi.org/10.1001/jamanetworkopen.2020.33972
+  - label: Code
+    url: https://osf.io/s5vbg/
+  - label: Data
+    url: https://osf.io/p7gs2/
+  abstract: ' <strong>Importance</strong>  The benefits of responsible sharing of individual-participant data (IPD) from clinical studies are well recognized, but stakeholders often disagree on how to align those benefits with privacy risks, costs, and incentives for clinical trialists and sponsors. The International Committee of Medical Journal Editors (ICMJE) required a data sharing statement (DSS) from submissions reporting clinical trials effective July 1, 2018. The required DSSs provide a window into current data sharing rates, practices, and norms among trialists and sponsors.<br><br><strong>Objective</strong>  To evaluate the implementation of the ICMJE DSS requirement in 3 leading medical journals: JAMA, Lancet, and New England Journal of Medicine (NEJM).<br><br><strong>Design, Setting, and Participants</strong>  This is a cross-sectional study of clinical trial reports published as articles in JAMA, Lancet, and NEJM between July 1, 2018, and April 4, 2020. Articles not eligible for DSS, including observational studies and letters or correspondence, were excluded. A MEDLINE/PubMed search identified 487 eligible clinical trials in JAMA (112 trials), Lancet (147 trials), and NEJM (228 trials). Two reviewers evaluated each of the 487 articles independently.<br><br><strong>Exposure</strong>  Publication of clinical trial reports in an ICMJE medical journal requiring a DSS.<br><br><strong>Main Outcomes and Measures</strong>  The primary outcomes of the study were declared data availability and actual data availability in repositories. Other captured outcomes were data type, access, and conditions and reasons for data availability or unavailability. Associations with funding sources were examined.<br><br><strong>Results</strong>  A total of 334 of 487 articles (68.6%; 95% CI, 64%-73%) declared data sharing, with nonindustry NIH-funded trials exhibiting the highest rates of declared data sharing (89%; 95% CI, 80%-98%) and industry-funded trials the lowest (61%; 95% CI, 54%-68%). However, only 2 IPD sets (0.6%; 95% CI, 0.0%-1.5%) were actually deidentified and publicly available as of April 10, 2020. The remaining were supposedly accessible via request to authors (143 of 334 articles [42.8%]), repository (89 of 334 articles [26.6%]), and company (78 of 334 articles [23.4%]). Among the 89 articles declaring that IPD would be stored in repositories, only 17 (19.1%) deposited data, mostly because of embargo and regulatory approval. Embargo was set in 47.3% of data-sharing articles (158 of 334), and in half of them the period exceeded 1 year or was unspecified.<br><br><strong>Conclusions and Relevance</strong>  Most trials published in JAMA, Lancet, and NEJM after the implementation of the ICMJE policy declared their intent to make clinical data available. However, a wide gap between declared and actual data sharing exists. To improve transparency and data reuse, journals should promote the use of unique pointers to data set location and standardized choices for embargo periods and access requirements.'
+- id: covid-trials
+  year: 2020
+  date: '2020-10-01'
+  type: Journal article
+  title: 'The worldwide clinical trial research response to the COVID-19 pandemic: The first 100 days'
+  authors: Janiaud P, Axfors C, van’t Hooft J, et al. (incl. <strong>Danchev V</strong>), Hemkens LG
+  venue: <em>F1000Research</em>, 9, 1193
+  links:
+  - label: DOI
+    url: https://doi.org/10.12688/f1000research.26707.2
+- id: meta-research
+  year: 2020
+  date: '2020-03-01'
+  type: Journal article
+  title: Calibrating the scientific ecosystem through meta-research
+  authors: Hardwicke TE, Serghiou S, Janiaud P, <strong>Danchev V</strong>, Crüwell S, Goodman SN, Ioannidis JPA
+  venue: <em>Annual Review of Statistics and Its Application</em>, 7, 11–37
+  links:
+  - label: DOI
+    url: https://doi.org/10.1146/annurev-statistics-031219-041104
+  - label: Preprint
+    url: https://osf.io/preprints/metaarxiv/krb58/
+  abstract: While some scientists study insects, molecules, brains, or clouds, other scientists study science itself. Meta-research, or research-on-research, is a burgeoning discipline that investigates efficiency, quality, and bias in the scientific ecosystem, topics that have become especially relevant amid widespread concerns about the credibility of the scientific literature. Meta-research may help calibrate the scientific ecosystem toward higher standards by providing empirical evidence that informs the iterative generation and refinement of reform initiatives. We introduce a translational framework that involves (a) identifying problems, (b) investigating problems, (c) developing solutions, and (d) evaluating solutions. In each of these areas, we review key meta-research endeavors and discuss several examples of prior and ongoing work. The scientific ecosystem is perpetually evolving; the discipline of meta-research presents an opportunity to use empirical evidence to guide its development and maximize its potential.
+- id: centralized-communities
+  year: 2019
+  date: '2019-07-02'
+  type: Journal article
+  title: Centralized scientific communities are less likely to generate replicable results
+  authors: <strong>Danchev V</strong>, Rzhetsky A, Evans JA
+  venue: <em>eLife</em>, 8, e43094
+  links:
+  - label: DOI
+    url: https://doi.org/10.7554/eLife.43094
+  - label: Code
+    url: https://osf.io/ybgme/
+  - label: Data
+    url: https://osf.io/e7bkj/
+  - label: Poster
+    url: https://osf.io/x6k7y/
+  abstract: Concerns have been expressed about the robustness of experimental findings in several areas of science, but these matters have not been evaluated at scale. Here we identify a large sample of published drug-gene interaction claims curated in the Comparative Toxicogenomics Database (for example, benzo(a)pyrene decreases expression of SLC22A3) and evaluate these claims by connecting them with high-throughput experiments from the LINCS L1000 program. Our sample included 60,159 supporting findings and 4253 opposing findings about 51,292 drug-gene interaction claims in 3363 scientific articles. We show that claims reported in a single paper replicate 19.0% (95% confidence interval [CI], 16.9–21.2%) more frequently than expected, while claims reported in multiple papers replicate 45.5% (95% CI, 21.8–74.2%) more frequently than expected. We also analyze the subsample of interactions with two or more published findings (2493 claims; 6272 supporting findings; 339 opposing findings; 1282 research articles), and show that centralized scientific communities, which use similar methods and involve shared authors who contribute to many articles, propagate less replicable claims than decentralized communities, which use more diverse methods and contain more independent teams. Our findings suggest how policies that foster decentralized collaboration will increase the robustness of scientific findings in biomedical research.
+- id: migration-connectivity
+  year: 2018
+  date: '2018-05-01'
+  type: Journal article
+  title: 'Neither global nor local: Heterogeneous connectivity in spatial network structures of world migration'
+  authors: <strong>Danchev V</strong>, Porter MA
+  venue: <em>Social Networks</em>, 53, 4–19
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.socnet.2017.06.003
+  abstract: 'For a long time, geographic regions were considered the dominant spatial arbiter of international migration of people. However, since the late 1970s, many scholars have argued that movements reach beyond contiguous regions to connect distant, dispersed, and previously disconnected countries across the globe. The precise structure of world migration, however, remains an open question. We apply network analysis that incorporates spatial information to international migration-stock data to examine what multilateral structures of world migration have emerged from the interplay of regional concentration (local cohesion) and global interconnectedness (global cohesion) for the period 1960–2000. In the world migration network (WMN), nodes represent countries located in geographic space, and edges represent migrants from an origin country who live in a destination country during each decade. We characterize the large-scale structure and evolution of the WMN by algorithmically detecting international migration communities (i.e., sets of countries that are densely connected via migration) using a generalized modularity function for spatial, temporal, and directed networks. Our findings for the whole network suggest that movements in the WMN deviate significantly from the regional boundaries of the world and that international migration communities have become globally interconnected over time. However, we observe a strong variability in the distribution of strengths, neighborhood overlaps, and lengths of migration edges in the WMN. This manifests as three types of communities: global, local, and glocal. We find that long-distance movements in global communities bridge multiple non-contiguous countries, whereas local (and, to a lesser extent, glocal) communities remain trapped in contiguous geographic regions (or neighboring regions) for almost the whole period, contributing to a spatially fragmented WMN. Our findings demonstrate that world migration is neither regionally concentrated nor globally interconnected, but instead exhibits a heterogeneous connectivity pattern that channels unequal migration opportunities across the world.'
