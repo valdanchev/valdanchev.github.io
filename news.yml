@@ -1,8 +1,7 @@
 # News items, newest first. Each item: date (YYYY-MM-DD) and text (Markdown links allowed as HTML).
 # The homepage shows the five most recent items; the News page shows all of them.
 
-- date: 2026-11-01
-  label: "2026"
+- date: 2025-08-27
   text: >-
     I have been promoted to Senior Lecturer (Associate Professor) in Business Analytics at the
     School of Business and Management, Queen Mary University of London.
@@ -18,6 +17,12 @@
     Our paper <a href="https://doi.org/10.1371/journal.pcbi.1012232"><em>Ten simple rules for building and
     maintaining a responsible data science workflow</em></a> (with Sara Stoudt, Yacine Jernite, Brandeis Marshall,
     Ben Marwick, Malvika Sharan and Kirstie Whitaker) is published in <em>PLOS Computational Biology</em>.
+
+- date: 2024-03-21
+  text: >-
+    I co-organised the <a href="https://www.responsible-ai.science">Workshop on Responsible Data Science and AI
+    Research (Fairness | Safety | Reproducibility)</a> with Adrian Weller, Malvika Sharan and Amaya Gallagher-Syed,
+    hosted by the Digital Environment Research Institute (DERI), Queen Mary University of London.
 
 - date: 2022-10-24
   text: >-
