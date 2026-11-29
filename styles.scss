@@ -25,3 +25,4 @@ $navbar-fg: #333333;
 
 .interests ul { margin-bottom: 0; }
 @media (max-width: 576px) { .news-date { flex-basis: 5.2rem; } }
+.talk-note { font-size: .72em; text-transform: uppercase; letter-spacing: .04em; color: $text-muted; margin-left: .35rem; white-space: nowrap; }

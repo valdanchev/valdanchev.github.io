@@ -25,7 +25,7 @@
   date: '2022-11-09'
   type: Preprint
   title: 'BLOOM: A 176B-parameter open-access multilingual language model'
-  authors: BigScience Workshop (incl. <strong>Danchev V</strong>)
+  authors: Le Scao T, et al. (BigScience Workshop, incl. <strong>Danchev V</strong>)
   venue: <em>arXiv</em>:2211.05100
   links:
   - label: arXiv
@@ -61,7 +61,7 @@
   date: '2021-10-25'
   type: Journal article
   title: 'Medical journal requirements for clinical trial data sharing: Ripe for improvement'
-  authors: Naudet F, et al. (incl. <strong>Danchev V</strong>)
+  authors: Naudet F, Siebert M, Pellen C, Gaba J, Axfors C, Cristea I, <strong>Danchev V</strong>, Mansmann U, Ohmann C, Wallach JD, Moher D, Ioannidis JPA
   venue: <em>PLOS Medicine</em>, 18(10), e1003844
   links:
   - label: DOI
@@ -96,13 +96,23 @@
   - label: Data
     url: https://osf.io/p7gs2/
   abstract: ' <strong>Importance</strong>  The benefits of responsible sharing of individual-participant data (IPD) from clinical studies are well recognized, but stakeholders often disagree on how to align those benefits with privacy risks, costs, and incentives for clinical trialists and sponsors. The International Committee of Medical Journal Editors (ICMJE) required a data sharing statement (DSS) from submissions reporting clinical trials effective July 1, 2018. The required DSSs provide a window into current data sharing rates, practices, and norms among trialists and sponsors.<br><br><strong>Objective</strong>  To evaluate the implementation of the ICMJE DSS requirement in 3 leading medical journals: JAMA, Lancet, and New England Journal of Medicine (NEJM).<br><br><strong>Design, Setting, and Participants</strong>  This is a cross-sectional study of clinical trial reports published as articles in JAMA, Lancet, and NEJM between July 1, 2018, and April 4, 2020. Articles not eligible for DSS, including observational studies and letters or correspondence, were excluded. A MEDLINE/PubMed search identified 487 eligible clinical trials in JAMA (112 trials), Lancet (147 trials), and NEJM (228 trials). Two reviewers evaluated each of the 487 articles independently.<br><br><strong>Exposure</strong>  Publication of clinical trial reports in an ICMJE medical journal requiring a DSS.<br><br><strong>Main Outcomes and Measures</strong>  The primary outcomes of the study were declared data availability and actual data availability in repositories. Other captured outcomes were data type, access, and conditions and reasons for data availability or unavailability. Associations with funding sources were examined.<br><br><strong>Results</strong>  A total of 334 of 487 articles (68.6%; 95% CI, 64%-73%) declared data sharing, with nonindustry NIH-funded trials exhibiting the highest rates of declared data sharing (89%; 95% CI, 80%-98%) and industry-funded trials the lowest (61%; 95% CI, 54%-68%). However, only 2 IPD sets (0.6%; 95% CI, 0.0%-1.5%) were actually deidentified and publicly available as of April 10, 2020. The remaining were supposedly accessible via request to authors (143 of 334 articles [42.8%]), repository (89 of 334 articles [26.6%]), and company (78 of 334 articles [23.4%]). Among the 89 articles declaring that IPD would be stored in repositories, only 17 (19.1%) deposited data, mostly because of embargo and regulatory approval. Embargo was set in 47.3% of data-sharing articles (158 of 334), and in half of them the period exceeded 1 year or was unspecified.<br><br><strong>Conclusions and Relevance</strong>  Most trials published in JAMA, Lancet, and NEJM after the implementation of the ICMJE policy declared their intent to make clinical data available. However, a wide gap between declared and actual data sharing exists. To improve transparency and data reuse, journals should promote the use of unique pointers to data set location and standardized choices for embargo periods and access requirements.'
+- id: covid-trials
+  year: 2020
+  date: '2020-10-01'
+  type: Journal article
+  title: 'The worldwide clinical trial research response to the COVID-19 pandemic: The first 100 days'
+  authors: Janiaud P, Axfors C, van’t Hooft J, et al. (incl. <strong>Danchev V</strong>), Hemkens LG
+  venue: <em>F1000Research</em>, 9, 1193
+  links:
+  - label: DOI
+    url: https://doi.org/10.12688/f1000research.26707.2
 - id: meta-research
   year: 2020
   date: '2020-03-01'
   type: Journal article
   title: Calibrating the scientific ecosystem through meta-research
   authors: Hardwicke TE, Serghiou S, Janiaud P, <strong>Danchev V</strong>, Crüwell S, Goodman SN, Ioannidis JPA
-  venue: <em>Annual Review of Statistics and Its Application</em>, 7
+  venue: <em>Annual Review of Statistics and Its Application</em>, 7, 11–37
   links:
   - label: DOI
     url: https://doi.org/10.1146/annurev-statistics-031219-041104
@@ -132,7 +142,7 @@
   type: Journal article
   title: 'Neither global nor local: Heterogeneous connectivity in spatial network structures of world migration'
   authors: <strong>Danchev V</strong>, Porter MA
-  venue: <em>Social Networks</em>, 53
+  venue: <em>Social Networks</em>, 53, 4–19
   links:
   - label: DOI
     url: https://doi.org/10.1016/j.socnet.2017.06.003

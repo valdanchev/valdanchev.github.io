@@ -1,40 +1,137 @@
-# Talks and posters, newest first.
+# Talks, newest first. Fields: date, title, event, location (optional), url (optional), note (optional).
+
+- date: 2025-12-03
+  title: "Data Governance and Access to Social Media Data"
+  event: "Promoting Research in Social Media and Health (PRISM Health) Symposium, University of California San Francisco"
+  location: "San Francisco, USA"
+  note: "Invited talk"
+
+- date: 2025-11-19
+  title: "Building a Responsible Data Science Workflow for Business Research"
+  event: "'Food for Thought' Seminar, Norwich Business School, University of East Anglia"
+  location: "Norwich, UK"
+  note: "Invited talk"
+
+- date: 2025-11-06
+  title: "Can Exposure to Multiple Reasoning Models Mitigate Human Overreliance on Large Language Models (LLMs)? A Survey Experiment"
+  event: "DERI Seminar, Digital Environment Research Institute, Queen Mary University of London"
+  location: "London, UK"
+  note: "Invited talk"
+
+- date: 2025-10-23
+  title: "Can Exposure to Multiple Reasoning Models Mitigate Human Overreliance on Large Language Models (LLMs)?"
+  event: "Complexity meeting, Centre for Complexity Science, Imperial College London"
+  location: "London, UK"
+  note: "Invited talk"
 
 - date: 2024-03-21
-  title: "Workshop on Responsible Data Science and AI Research (Fairness | Safety | Reproducibility) (co-organiser)"
-  event: "Digital Environment Research Institute (DERI), Queen Mary University of London"
+  title: "Introduction to the Workshop on Responsible Data Science and AI Research"
+  event: "Workshop on Responsible Data Science and AI Research: Fairness, Safety, Reproducibility, Digital Environment Research Institute (DERI), Queen Mary University of London"
   location: "London, UK"
   url: "https://www.responsible-ai.science"
+  note: "Main organiser"
+
+- date: 2024-02-28
+  title: "Building a Responsible Data Science and Machine Learning Workflow"
+  event: "Computational and Quantitative Methods (CQM) Cluster Workshop on Statistical Machine Learning in Economics and Finance, Queen Mary University of London"
+  location: "London, UK"
+
+- date: 2024-02-28
+  title: "Digital Data Governance"
+  event: "Roundtable on Digital Research Methods, School of Business and Management, Queen Mary University of London"
+  location: "London, UK"
+
+- date: 2024-02-19
+  title: "Embedding Data Science Principles in Doctoral Research Projects"
+  event: "Doctoral and Early Career Researcher Symposium, Queen Mary University of London"
+  location: "London, UK"
+
+- date: 2023-12-07
+  title: "Data Governance of Social Media Data"
+  event: "Promoting Research in Social Media and Health (PRISM Health) Symposium, University of California San Francisco"
+  location: "San Francisco, USA"
+
+- date: 2023-11-22
+  title: "Data Governance and Responsible Sharing of Multimodal Data for AI Research"
+  event: "First Multimodal AI Research Sprint, The Alan Turing Institute and University of Sheffield Centre for Machine Intelligence"
+  location: "London, UK"
+
+- date: 2023-01-25
+  title: "Large Language Models: What Are They and How Should We Govern Them?"
+  event: "Roundtable on AI and Digital Societies, School of Business and Management, Queen Mary University of London"
+  location: "London, UK"
 
 - date: 2022-02-23
-  title: "Invited talk"
-  event: "Toronto Workshop on Reproducibility (CANSSI Ontario and the Data Sciences Institute, University of Toronto)"
+  title: "Reproducibility and Replicability of Large Pre-trained Language Models"
+  event: "2022 Toronto Workshop on Reproducibility, CANSSI Ontario and the Data Sciences Institute, University of Toronto"
   location: "Online"
+  note: "Invited talk"
 
-- date: 2021-12-03
-  title: "Networked Marketplaces for Responsible Sharing of Research Data (lightning talk)"
-  event: "Association for Interdisciplinary Metaresearch and Open Science conference (AIMOS 2021)"
+- date: 2021-11-30
+  title: "Networked Marketplaces for Responsible Sharing of Research Data"
+  event: "Association for Interdisciplinary Metaresearch and Open Science Conference (AIMOS 2021)"
   location: "Online"
 
 - date: 2021-10-28
-  title: "Building Responsible Data Science Workflows: Transparency, Reproducibility, and Ethics by Design (panel organiser)"
+  title: "Building Responsible Data Science Workflows: Transparency, Reproducibility, and Ethics by Design"
   event: "PyData Global 2021"
   location: "Online"
   url: "https://pydata.org/global2021/schedule/presentation/130/transparent-responsible-and-trustworthy-data-science-workflows/"
+  note: "Panel organiser"
 
 - date: 2021-06-16
-  title: "Reproducible Data Science: an open learning resource"
-  event: "2021 National Workshop on Data Science Education, UC Berkeley"
+  title: "Reproducible Data Science with Python Jupyter Tools and Real-World COVID-19 Data"
+  event: "2021 National Workshop on Data Science Education, Division of Computing, Data Science, and Society, UC Berkeley"
   location: "Online"
 
 - date: 2020-09-09
-  title: "Evaluation of Clinical Trial Data Sharing Policy in Leading Medical Journals (poster)"
-  event: "Reproducibility, Replicability and Trust in Science"
-  location: "Wellcome Genome Campus, UK"
-  url: "https://coursesandconferences.wellcomegenomecampus.org/our-events/reproducibility-replicability-trust-in-science-2020/"
+  title: "Evaluation of Clinical Trial Data Sharing Policy in Leading Medical Journals"
+  event: "Reproducibility, Replicability and Trust in Science, Wellcome Connecting Science"
+  location: "Online"
+
+- date: 2020-06-11
+  title: "Designing a Clinical-Data Marketplace to Accelerate Sharing and Reuse of COVID-19 Clinical Data and Beyond"
+  event: "METRICS International Seminar, Meta-Research Innovation Center at Stanford (METRICS)"
+  location: "Online"
 
 - date: 2019-12-06
-  title: "Multiplex Social Media Networks: Addressing Vaping (Mis)information and Prevention"
-  event: "Promoting Research in Social Media and Health (PRISM) Symposium"
+  title: "Multiplex Social Networks and Vaping Cessation: An Online Social Network Intervention"
+  event: "Promoting Research in Social Media and Health (PRISM Health) Symposium, University of California San Francisco"
   location: "San Francisco, USA"
-  url: "https://prism.ucsf.edu/news/highlights-promoting-research-social-media-and-health-conference-prism-2019"
+  note: "Best Rapid Fire Presentation by a trainee"
+
+- date: 2018-07-13
+  title: "Centralized \"Big Science\" Communities More Likely Generate Non-Replicable Results"
+  event: "4th Annual International Conference on Computational Social Science, Kellogg School of Management, Northwestern University"
+  location: "Evanston, USA"
+
+- date: 2018-05-23
+  title: "Credibility of Scientific Claims"
+  event: "3rd Science of Science Chicago Meeting"
+  location: "Chicago, USA"
+
+- date: 2018-02-07
+  title: "Centralized Scientific Communities More Likely Generate Non-Replicable Results"
+  event: "Economic Sociology Working Group, MIT Sloan School of Management"
+  location: "Cambridge, USA"
+
+- date: 2018-01-01
+  label: "2018"
+  title: "Centralized Scientific Communities More Likely Generate Non-Replicable Results"
+  event: "Organizations & Markets Workshop, Chicago Booth, University of Chicago"
+  location: "Chicago, USA"
+
+- date: 2016-06-24
+  title: "Weighting Experimental Claims to Leverage Scientific Exploration"
+  event: "2nd Annual International Conference on Computational Social Science, Kellogg School of Management, Northwestern University"
+  location: "Evanston, USA"
+
+- date: 2015-06-23
+  title: "Global and Local Connectivity in a Multilayer Spatial Network of World Migration"
+  event: "XXXV Sunbelt Social Networks Conference, International Network for Social Network Analysis (INSNA)"
+  location: "Brighton, UK"
+
+- date: 2014-06-24
+  title: "Community Structures in the Spatial Network of Global Migration"
+  event: "Mathematics Research Communities Conference on Network Science, American Mathematical Society"
+  location: "Snowbird, USA"
