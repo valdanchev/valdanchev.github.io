@@ -1,0 +1,13 @@
+---
+title: "News"
+aliases:
+  - /news/
+  - /post/
+listing:
+  contents: news.yml
+  template: _templates/news.ejs
+  sort: "date desc"
+  date-format: "D MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+---

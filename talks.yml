@@ -1,0 +1,34 @@
+# Talks and posters, newest first.
+
+- date: 2022-02-23
+  title: "Invited talk"
+  event: "Toronto Workshop on Reproducibility (CANSSI Ontario and the Data Sciences Institute, University of Toronto)"
+  location: "Online"
+
+- date: 2021-12-03
+  title: "Networked Marketplaces for Responsible Sharing of Research Data (lightning talk)"
+  event: "Association for Interdisciplinary Metaresearch and Open Science conference (AIMOS 2021)"
+  location: "Online"
+
+- date: 2021-10-28
+  title: "Building Responsible Data Science Workflows: Transparency, Reproducibility, and Ethics by Design (panel organiser)"
+  event: "PyData Global 2021"
+  location: "Online"
+  url: "https://pydata.org/global2021/schedule/presentation/130/transparent-responsible-and-trustworthy-data-science-workflows/"
+
+- date: 2021-06-16
+  title: "Reproducible Data Science: an open learning resource"
+  event: "2021 National Workshop on Data Science Education, UC Berkeley"
+  location: "Online"
+
+- date: 2020-09-09
+  title: "Evaluation of Clinical Trial Data Sharing Policy in Leading Medical Journals (poster)"
+  event: "Reproducibility, Replicability and Trust in Science"
+  location: "Wellcome Genome Campus, UK"
+  url: "https://coursesandconferences.wellcomegenomecampus.org/our-events/reproducibility-replicability-trust-in-science-2020/"
+
+- date: 2019-12-06
+  title: "Multiplex Social Media Networks: Addressing Vaping (Mis)information and Prevention"
+  event: "Promoting Research in Social Media and Health (PRISM) Symposium"
+  location: "San Francisco, USA"
+  url: "https://prism.ucsf.edu/news/highlights-promoting-research-social-media-and-health-conference-prism-2019"

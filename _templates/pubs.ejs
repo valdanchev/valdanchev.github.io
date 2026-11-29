@@ -1,0 +1,17 @@
+<% let lastYear = null; %>
+<% for (const item of items) { %>
+<% if (item.year !== lastYear) { lastYear = item.year; %>
+<h3 class="pub-year anchored"><%= item.year %></h3>
+<% } %>
+<div class="pub" id="<%= item.id %>" <%= metadataAttrs(item) %>>
+<div class="pub-title"><%= item.title %></div>
+<div class="pub-authors"><%= item.authors %></div>
+<div class="pub-venue"><%= item.venue %> <span class="pub-type"><%= item.type %></span></div>
+<div class="pub-links">
+<% for (const l of (item.links || [])) { %><a class="btn btn-sm btn-outline-primary" href="<%= l.url %>"><%= l.label %></a><% } %>
+</div>
+<% if (item.abstract) { %>
+<details class="pub-abstract"><summary>Abstract</summary><p><%= item.abstract %></p></details>
+<% } %>
+</div>
+<% } %>
