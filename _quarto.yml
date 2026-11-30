@@ -16,6 +16,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: about.qmd
+        text: About
       - href: publications.qmd
         text: Publications
       - href: talks.qmd
@@ -50,5 +52,7 @@ format:
       dark: [cosmo, styles.scss, styles-dark.scss]
     toc: false
     page-layout: article
+    grid:
+      body-width: 1050px
     smooth-scroll: true
     link-external-newwindow: false
